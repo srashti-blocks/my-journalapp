@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Diary Entry</title>
+  <link rel="stylesheet" href="style.css">  
+  <script src="popup.js" defer></script>  
+</head>
+<body>
+  <div class="diary-page">  
+    <h1>My journey companion</h1>  <!-- Header for the diary -->
+    <div class="diary-entry">
+      <textarea id="entryText" placeholder="Write your thoughts here..."></textarea>  <!-- Text area for writing -->
+      <button id="recordAudio">Record Audio</button>
+      <button id="stopRecording">stop Recording Audio</button>  
+        
+      <input type="file" id="uploadImage" accept="image/*"> 
+      <div id="stuckImages" class="stuck-images"></div> 
+      <button id="generatePrompt">let ai write for you</button> 
+      <div id="outputArea"></div>  <!-- Area to show results, like AI-generated content -->
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body {
+  font-family: 'Arial', cursive;  /* Use a font that looks like handwriting */
+  background-color: #a18c8c;  /* Light background for a paper-like feel */
+  margin: 0;
+  padding: 10px;
+}
+
+.diary-page {
+  background-color: #c8bbbb;  /* White background for the diary page */
+  border: 2px solid #ccc;  /* Border to look like a notebook edge */
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);  /* Subtle shadow for depth */
+  min-height: 300px;  /* Minimum height to fill the popup */
+}
+
+.diary-entry {
+  margin-top: 20px;
+}
+
+textarea#entryText {
+  width: 95%;
+  height: 150px;  /* Tall area for writing, like a diary page */
+  border: 1px dashed #000;  /* Dashed border to mimic diary lines */
+  padding: 10px;
+  font-size: 16px;
+  resize: none;  /* Prevent resizing for a fixed diary feel */
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  background-color: #007bff;  /* Blue buttons for a clean look */
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.stuck-images {
+  margin-top: 20px;
+}
+
+.stuck-images img {
+  max-width: 150px;  /* Limit image size to look like stuck photos */
+  margin: 5px;
+  border: 2px solid #000;  /* Border to make it look like it's stuck on the page */
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);  /* Shadow for a 3D sticker effect */
+}
